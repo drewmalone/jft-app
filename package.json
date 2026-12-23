@@ -27,7 +27,7 @@
     "@hono/zod-openapi": "^1.6.3",
     "@soniox/client": "^2.5.0",
     "content-type": "^3.1.1",
-    "hono": "^4.13.16",
+    "hono": "^4.13.28",
     "next": "^16.4.5",
     "openai": "^7.53.0",
     "react": "^19.1.0",
